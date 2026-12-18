@@ -4,7 +4,7 @@
 
 - 1 litr mleka
 - 1 szklanka cukru
-- 5 kopczastych łyżek mąki
+- 5 kopczastych łyżek mąki ziemniaczanej
 - 1 jajko
 - pół kg masła
 - 5 torebek cukru wanilinowego
